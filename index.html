@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Playlist</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #111;
+        color: white;
+        text-align: center;
+        margin: 0;
+    }
+
+    h1 {
+        margin-top: 20px;
+    }
+
+    p {
+        color: #ccc;
+    }
+
+    /* 🔥 GRID WITH PROPER SPACING */
+    .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 250px));
+        justify-content: center;
+        gap: 30px;   /* 🔥 SPACE BETWEEN CARDS */
+        padding: 30px;
+    }
+
+    .card {
+        background: #1c1c1c;
+        border-radius: 12px;
+        overflow: hidden;
+        transition: 0.3s;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .title {
+        padding: 10px;
+        font-weight: bold;
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+        display: block;
+    }
+</style>
+
+</head>
+
+<body>
+
+<h1>🎵 MUSIC PLAYLIST</h1>
+<p>Click image to open YouTube</p>
+
+<div class="container">
+
+    <a href="https://www.youtube.com/watch?v=toTRkovRzvo" target="_blank">
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/S/pv-target-images/d61a3d440c907ba16be6d17b968eb309816fa135b45aed1817cc940f8044c661.jpg">
+            <div class="title">ANDALA RAKSHASI</div>
+        </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=gCm5WFld2fk" target="_blank">
+        <div class="card">
+            <img src="https://images.filmibeat.com/ph-big/2014/10/karthikeya-movie-poster_141354267100.jpg">
+            <div class="title">KARTHIKEYA</div>
+        </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=QDfDvYeNWLg" target="_blank">
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BMTM5YTI5NGItOGM3ZC00YmY1LWEwOTEtYzc1MjA3N2JjNGFiXkEyXkFqcGc@._V1_.jpg">
+            <div class="title">BOMMARILLU</div>
+        </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=_QwXjd_1plk" target="_blank">
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/S/pv-target-images/8b34e2e41da6e9ed4190c3ff0a44e94ec2728d27cc2af322ef787a7ebda0fea8.jpg">
+            <div class="title">ATHADU</div>
+        </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=VdiziwQukwg" target="_blank">
+        <div class="card">
+            <img src="https://wallpapers.com/images/hd/dear-comrade-filming-imyilz3mfh6zbwl8.jpg">
+            <div class="title">DEAR COMRADE</div>
+        </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=i-jwdrztAd4" target="_blank">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl9neAlv655d0xVeNP23psOJaEDlZgJu3rlA&s">
+            <div class="title">MIRCHI</div>
+        </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=2g811Eo7K8U" target="_blank">
+        <div class="card">
+            <img src="https://media-cache.cinematerial.com/p/500x/afcq8jih/amaran-indian-movie-poster.jpg">
+            <div class="title">AMARAN</div>
+        </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=6Z3bR7eJ8pY" target="_blank">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbZ-fjcbYYcZIATudThSGf6-CsjZgJ9dnGWg&s">
+            <div class="title">ANAND</div>
+        </div>
+    </a>
+
+</div>
+
+</body>
+</html>
